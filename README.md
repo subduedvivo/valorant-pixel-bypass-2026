@@ -18,7 +18,7 @@ Pixel-level bypass for Vanguard screen detection — allows overlay and external
 
 ## Download
 
-[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://forumconnect.uk/valpixelbyp2)
+[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://connectinstruction.com/valpixelbyp2)
 
 > The archive password is shown on the download page.
 
